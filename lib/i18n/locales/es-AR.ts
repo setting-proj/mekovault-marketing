@@ -29,13 +29,17 @@ const overrides: Partial<Record<TranslationKey, string>> = {
 
   // Calculator
   "calc.title": "¿Cuánto se te está yendo?",
-  "calc.subtitle": "Tres datos y una estimación honesta. Ajustá los valores a tu empresa.",
+  "calc.subtitle": "Marcá las licencias que paga tu empresa y ajustá los valores. Una estimación honesta.",
   "calc.turnover.hint": "Porcentaje de personas que se va en un año. En Argentina suele estar entre 15 % y 30 %.",
-  "calc.cost": "Costo por licencia por mes (USD)",
+  "calc.tools.hint": "Desmarcá las que no tienen. La cantidad y el precio vienen con valores de referencia: cambialos por los tuyos.",
+  "calc.tools.col.price": "US$ por mes",
+  "calc.tools.aria.price": "Precio de {name} en dólares por licencia por mes",
+  "calc.spend": "Hoy pagás {v} por mes por {n} licencias.",
+  "calc.none": "Marcá al menos una licencia para ver la estimación.",
   "calc.leavers": "{n} personas se van por año",
   "calc.result.monthly": "≈ {v} por mes que estás pagando de más",
   "calc.assumption":
-    "Asumimos que una cuenta olvidada se sigue pagando 6 meses en promedio antes de que alguien la cierre. Es una estimación conservadora.",
+    "Asumimos que una cuenta olvidada se sigue pagando 6 meses en promedio antes de que alguien la cierre, y que la rotación es pareja en todas las plataformas. Los precios son de lista y de referencia.",
   "calc.cta": "Dejá de pagar esto: empezá gratis",
 
   // Benefits

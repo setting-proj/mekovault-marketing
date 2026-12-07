@@ -26,7 +26,7 @@ const overrides: Partial<Record<TranslationKey, string>> = {
   "calc.turnover.hint": "Porcentaje de colaboradores que sale en un año. En México suele estar entre 15 % y 35 %.",
   "calc.leavers": "{n} colaboradores salen al año",
   "calc.assumption":
-    "Asumimos que una cuenta olvidada se sigue pagando 6 meses en promedio antes de que alguien la dé de baja. Es una estimación conservadora.",
+    "Asumimos que una cuenta olvidada se sigue pagando 6 meses en promedio antes de que alguien la dé de baja, y que la rotación es pareja en todas las plataformas. Los precios son de lista y de referencia.",
 
   // Benefits
 
@@ -72,7 +72,7 @@ const overrides: Partial<Record<TranslationKey, string>> = {
   // Calculator (títulos y CTA)
   "calc.title": "¿Cuánto dinero se te está yendo?",
   "calc.subtitle":
-    "Tres datos y una estimación honesta. Ajusta los valores a tu empresa.",
+    "Marca las licencias que paga tu empresa y ajusta los valores. Una estimación honesta.",
   "calc.cta": "Deja de pagar esto: empieza gratis",
 
   // Pricing (home)

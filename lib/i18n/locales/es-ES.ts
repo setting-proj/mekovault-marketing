@@ -17,7 +17,6 @@ const overrides: Partial<Record<TranslationKey, string>> = {
   "meta.title": "Mekovault · Licencias y cuentas que se administran solas, con IA y sin IT",
   "hero.subtitle": "La IA de Mekovault detecta quién entra, quién sale y qué licencias sobran, y te lo deja listo para aprobar en un clic. Google Workspace, Slack, Zoom, Figma y todo lo que pagas por persona.",
   "calc.turnover.hint": "Porcentaje de personas que sale en un año. En España suele estar entre 10 % y 25 %.",
-  "calc.cost": "Coste por licencia al mes (USD)",
   "faq.subtitle": "Recopilado de conversaciones con empresas de España y Latinoamérica.",
   "faq.security.a":
     "Mekovault solo puede crear, bloquear y modificar cuentas. No lee correos ni archivos, y no pide permisos para hacerlo. Tus credenciales se guardan cifradas y separadas de las de otros clientes, y cada acción queda registrada con fecha y responsable. Cumplimos el RGPD y las guías de la AEPD.",

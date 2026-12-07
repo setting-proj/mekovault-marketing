@@ -52,7 +52,7 @@ const COPY: Record<Locale, Copy> = {
     connectors: ["Conectores de nómina", "Que las altas y bajas nazcan donde ya nacen."],
     upcoming: ["Plataformas en preparación", "Qué va a hacer cada conector y cómo se maneja mientras no está."],
     help: ["Centro de ayuda", "Alias, cuentas genéricas, reactivar un usuario, cambiar de dominio, delegar un buzón, licencias de Zoom y Slack."],
-    calc: ["Calculadora de licencias", "Cuánto se te fuga al año en licencias de gente que ya no está. Tres datos y una estimación honesta."],
+    calc: ["Calculadora de licencias", "Cuánto se te fuga al año en licencias de gente que ya no está. Marca las licencias que pagas y mira una estimación honesta."],
   },
   "es-AR": {
     eyebrow: "Guías y recursos",
@@ -70,7 +70,7 @@ const COPY: Record<Locale, Copy> = {
     connectors: ["Conectores de sueldos", "Que las altas y bajas nazcan donde ya nacen."],
     upcoming: ["Plataformas en preparación", "Qué va a hacer cada conector y cómo se maneja mientras no está."],
     help: ["Centro de ayuda", "Alias, cuentas genéricas, reactivar un usuario, cambiar de dominio, delegar una casilla, licencias de Zoom y Slack."],
-    calc: ["Calculadora de licencias", "Cuánto se te va por año en licencias de gente que ya no está. Tres datos y una estimación honesta."],
+    calc: ["Calculadora de licencias", "Cuánto se te va por año en licencias de gente que ya no está. Marcá las licencias que pagás y mirá una estimación honesta."],
   },
   "es-MX": {
     eyebrow: "Guías y recursos",
@@ -88,7 +88,7 @@ const COPY: Record<Locale, Copy> = {
     connectors: ["Conectores de nómina", "Que las altas y bajas nazcan donde ya nacen."],
     upcoming: ["Plataformas en preparación", "Qué va a hacer cada conector y cómo se maneja mientras no está."],
     help: ["Centro de ayuda", "Alias, cuentas genéricas, reactivar un usuario, cambiar de dominio, delegar un buzón, licencias de Zoom y Slack."],
-    calc: ["Calculadora de licencias", "Cuánto se te fuga al año en licencias de gente que ya no está. Tres datos y una estimación honesta."],
+    calc: ["Calculadora de licencias", "Cuánto se te fuga al año en licencias de gente que ya no está. Marca las licencias que pagas y mira una estimación honesta."],
   },
   "es-ES": {
     eyebrow: "Guías y recursos",
@@ -106,7 +106,7 @@ const COPY: Record<Locale, Copy> = {
     connectors: ["Conectores de nómina", "Que las altas y bajas nazcan donde ya nacen."],
     upcoming: ["Plataformas en preparación", "Qué va a hacer cada conector y cómo se maneja mientras no está."],
     help: ["Centro de ayuda", "Alias, cuentas genéricas, reactivar un usuario, cambiar de dominio, delegar un buzón, licencias de Zoom y Slack."],
-    calc: ["Calculadora de licencias", "Cuánto se te fuga al año en licencias de gente que ya no está. Tres datos y una estimación honesta."],
+    calc: ["Calculadora de licencias", "Cuánto se te fuga al año en licencias de gente que ya no está. Marca las licencias que pagas y mira una estimación honesta."],
   },
   "en-US": {
     eyebrow: "Guides and resources",
@@ -124,7 +124,7 @@ const COPY: Record<Locale, Copy> = {
     connectors: ["Payroll connectors", "So joiners and leavers start where they already start."],
     upcoming: ["Platforms in preparation", "What each connector will do and how it is handled meanwhile."],
     help: ["Help center", "Aliases, shared accounts, reactivating a user, changing domain, delegating a mailbox, Zoom and Slack seats."],
-    calc: ["License calculator", "How much leaks every year in licenses of people who already left. Three numbers and an honest estimate."],
+    calc: ["License calculator", "How much leaks every year in licenses of people who already left. Tick the licenses you pay for and see an honest estimate."],
   },
   "pt-BR": {
     eyebrow: "Guias e recursos",
@@ -142,7 +142,7 @@ const COPY: Record<Locale, Copy> = {
     connectors: ["Conectores de folha de pagamento", "Para que admissões e desligamentos nasçam onde já nascem."],
     upcoming: ["Plataformas em preparação", "O que cada conector fará e como é tratado enquanto não existe."],
     help: ["Central de ajuda", "Aliases, contas genéricas, reativar um usuário, trocar de domínio, delegar uma caixa de e-mail, licenças do Zoom e do Slack."],
-    calc: ["Calculadora de licenças", "Quanto vaza por ano em licenças de pessoas que já saíram. Três números e uma estimativa honesta."],
+    calc: ["Calculadora de licenças", "Quanto vaza por ano em licenças de pessoas que já saíram. Marque as licenças que você paga e veja uma estimativa honesta."],
   },
 };
 
