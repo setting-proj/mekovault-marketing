@@ -3,8 +3,8 @@
 /**
  * Home · dirección A: "el panel es el sitio".
  *
- * Siete secciones, con ritmo:
- *   1. Hero: texto a la izquierda + Centro de solicitudes dibujado.
+ * Con ritmo: primero el producto, después las guías (2026-12-07):
+ *   1. Hero: texto a la izquierda + el producto trabajando (HeroDemo, tres momentos).
  *   2. Navy: detalle de una baja + "Personas pide. Y listo".
  *   3. Licencias: texto + pantalla de Licencias y la lista de plataformas.
  *   4. Cifras grandes + calculadora de fuga.
@@ -23,7 +23,8 @@ import { LeakCalculator } from "@/components/LeakCalculator";
 import { FAQ } from "@/components/FAQ";
 import { WorkflowDiagram } from "@/components/WorkflowDiagram";
 import { LogoMarquee } from "@/components/LogoMarquee";
-import { RequestsCenterPanel } from "@/components/panels/RequestsCenterPanel";
+import { HeroDemo } from "@/components/HeroDemo";
+import { SecurityCheck } from "@/components/SecurityCheck";
 import { TicketDetailPanel } from "@/components/panels/TicketDetailPanel";
 import { LicensesPanel } from "@/components/panels/LicensesPanel";
 import { StatusPill } from "@/components/panels/shared";
@@ -69,8 +70,8 @@ export function HomeView() {
     <>
       {/* 1. Hero */}
       <section className="overflow-hidden border-b border-[#dbeaf2] bg-white">
-        <Container className="grid grid-cols-[minmax(0,1fr)] gap-12 pt-14 sm:pt-20 lg:grid-cols-[minmax(0,560px)_minmax(0,1fr)] lg:gap-14 lg:pt-24">
-          <div className="flex flex-col gap-7 lg:pb-16">
+        <Container className="grid grid-cols-[minmax(0,1fr)] gap-10 pt-14 sm:pt-20 lg:grid-cols-[minmax(0,500px)_minmax(0,1fr)] lg:gap-12 lg:pt-20">
+          <div className="flex flex-col gap-7 lg:pb-16 lg:pt-6">
             <h1 className="text-[36px] font-extrabold leading-[1.06] tracking-[-0.03em] text-[#03045e] sm:text-[46px] lg:text-[50px]">
               {t("hero.title.line1")}
               <br />
@@ -94,10 +95,8 @@ export function HomeView() {
             </div>
           </div>
 
-          <div className="min-w-0 self-start pb-8 lg:pb-0">
-            <div className="lg:-mb-px lg:w-[880px] lg:max-w-none">
-              <RequestsCenterPanel cut />
-            </div>
+          <div className="min-w-0 self-start pb-12 lg:pb-16">
+            <HeroDemo />
           </div>
         </Container>
       </section>
@@ -126,33 +125,6 @@ export function HomeView() {
           </div>
         </Container>
       </Section>
-
-      {/* 1a. Las preguntas que la gente busca (guías en español; plan de marketing 2026-10-11) */}
-      {(
-        <Section id="preguntas" compact className="border-b border-[#dbeaf2] bg-white">
-          <Container>
-            <SectionHeading eyebrow={t("searches.eyebrow")} title={t("searches.title")} desc={t("searches.desc")} />
-            <ul className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-              {(locale.startsWith("es") ? SEARCHES : SEARCHES_INTL).map((s) => (
-                <li key={s.href}>
-                  <Link
-                    href={s.href}
-                    className="flex h-full items-start justify-between gap-4 rounded-[10px] border border-[#dbeaf2] bg-white p-5 text-[16px] font-bold leading-snug text-[#03045e] transition-colors hover:border-[#0077b6]"
-                  >
-                    <span>{t(s.key)}</span>
-                    <ArrowRight className="mt-0.5 size-5 shrink-0 text-[#0077b6]" />
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            <div className="mt-8">
-              <ArrowLink href="/recursos" className="text-base">
-                {t("searches.link")}
-              </ArrowLink>
-            </div>
-          </Container>
-        </Section>
-      )}
 
       {/* 1b. Gobernanza: todo nace en la nómina (Jorge, 2026-10-03) */}
       <Section id="gobernanza" tone="panel" className="scroll-mt-20 border-b border-[#dbeaf2]">
@@ -248,8 +220,26 @@ export function HomeView() {
         </Container>
       </Section>
 
+      {/* 6a. Seguridad a la vista: la verificación de acceso del portal (2026-12-07) */}
+      <Section id="seguridad" tone="panel" className="scroll-mt-20 border-y border-[#dbeaf2]">
+        <Container className="grid grid-cols-[minmax(0,1fr)] gap-10 lg:grid-cols-[minmax(0,560px)_minmax(0,1fr)] lg:items-center lg:gap-16">
+          <div className="flex flex-col gap-7">
+            <SectionHeading eyebrow={t("sec.eyebrow")} title={t("sec.title")} desc={t("sec.desc")} />
+            <ul className="flex flex-col gap-4">
+              <Bullet strong={t("sec.b1.strong")} rest={t("sec.b1.rest")} />
+              <Bullet strong={t("sec.b2.strong")} rest={t("sec.b2.rest")} />
+              <Bullet strong={t("sec.b3.strong")} rest={t("sec.b3.rest")} />
+            </ul>
+            <ArrowLink href="/governance" className="text-base">
+              {t("sec.link")}
+            </ArrowLink>
+          </div>
+          <SecurityCheck />
+        </Container>
+      </Section>
+
       {/* 6. Preguntas */}
-      <Section id="faq" tone="panel" className="border-y border-[#dbeaf2]">
+      <Section id="faq">
         <Container className="grid grid-cols-[minmax(0,1fr)] gap-10 lg:grid-cols-[minmax(0,400px)_minmax(0,1fr)] lg:gap-16">
           <SectionHeading eyebrow={t("faq.eyebrow")} title={t("faq.title")} desc={t("faq.subtitle")} />
           <FAQ
@@ -267,6 +257,33 @@ export function HomeView() {
           />
         </Container>
       </Section>
+
+      {/* 1a. Las preguntas que la gente busca (guías en español; plan de marketing 2026-10-11) */}
+      {(
+        <Section id="preguntas" compact tone="panel" className="border-y border-[#dbeaf2]">
+          <Container>
+            <SectionHeading eyebrow={t("searches.eyebrow")} title={t("searches.title")} desc={t("searches.desc")} />
+            <ul className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {(locale.startsWith("es") ? SEARCHES : SEARCHES_INTL).map((s) => (
+                <li key={s.href}>
+                  <Link
+                    href={s.href}
+                    className="flex h-full items-start justify-between gap-4 rounded-[10px] border border-[#dbeaf2] bg-white p-5 text-[16px] font-bold leading-snug text-[#03045e] transition-colors hover:border-[#0077b6]"
+                  >
+                    <span>{t(s.key)}</span>
+                    <ArrowRight className="mt-0.5 size-5 shrink-0 text-[#0077b6]" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <div className="mt-8">
+              <ArrowLink href="/recursos" className="text-base">
+                {t("searches.link")}
+              </ArrowLink>
+            </div>
+          </Container>
+        </Section>
+      )}
 
       {/* 7. Llamado final */}
       <Section>

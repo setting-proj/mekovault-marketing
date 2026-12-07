@@ -8,31 +8,10 @@
 
 import { useT } from "@/lib/i18n/I18nProvider";
 import { cn } from "@/lib/cn";
+import { AreaNav } from "./AreaNav";
 import { StatCard, StatusPill, TableHead, TableRow, WindowFrame } from "./shared";
 
 const COLS = "52px 140px minmax(0,1fr) 96px 124px";
-
-function SideNav() {
-  const t = useT();
-  const group = "px-2 pb-1.5 text-[11px] font-semibold uppercase tracking-[0.08em] text-[#6f97b3]";
-  const item = "rounded-[7px] px-2.5 py-2";
-  return (
-    <div className="hidden w-[196px] shrink-0 flex-col gap-1.5 bg-[#03045e] p-4 text-[12.5px] font-semibold text-[#b9d7e6] lg:flex">
-      <div className={group}>{t("panel.nav.ops")}</div>
-      <div className={item}>{t("panel.nav.tickets")}</div>
-      <div className={cn(item, "bg-[#0b2a72] text-white")}>{t("panel.nav.center")}</div>
-      <div className={item}>{t("panel.nav.calendar")}</div>
-      <div className={item}>{t("panel.nav.origin")}</div>
-      <div className={cn(group, "pt-4")}>{t("panel.nav.platforms")}</div>
-      <div className={item}>{t("panel.nav.people")}</div>
-      <div className={item}>{t("panel.nav.licenses")}</div>
-      <div className={item}>{t("panel.nav.tasks")}</div>
-      <div className={cn(group, "pt-4")}>{t("panel.nav.settings")}</div>
-      <div className={item}>{t("panel.nav.roles")}</div>
-      <div className={item}>{t("panel.nav.audit")}</div>
-    </div>
-  );
-}
 
 function Callout({ n, children, className }: { n: number; children: React.ReactNode; className?: string }) {
   return (
@@ -59,7 +38,7 @@ export function RequestsCenterPanel({ cut = true }: { cut?: boolean }) {
     <div className="relative">
       <WindowFrame url={t("panel.url")} cut={cut}>
         <div className="flex min-h-[420px]">
-          <SideNav />
+          <AreaNav active="requests" />
           <div className="flex min-w-0 flex-1 flex-col gap-4 bg-[#f7fbfd] p-4 sm:p-5">
             <div className="flex flex-wrap items-baseline gap-x-3.5 gap-y-1">
               <div className="text-xl font-extrabold text-[#03045e]">{t("panel.nav.center")}</div>
